@@ -11,7 +11,7 @@ import {
 const App = () => {
   const socket = useMemo(
     () =>
-      io("http://localhost:3000", {
+      io("http://13.51.64.58:3000", {
         withCredentials: true,
       }),
     []
